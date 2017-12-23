@@ -13,4 +13,5 @@ The streamer name of the default target.
 If set to true, unbreakable blocks, like bedrock, will be replaced by any new blocks that spawn from a reward tier.
 ### non_replaceable_blocks (List [String](https://en.wikipedia.org/wiki/String_(computer_science)))
 This has a list of block ids that will not be replaced by new blocks that spawn from a reward tier. The format is `modId:blockId`. For Vanilla chests, this would be `minecraft:chest`. For a Chance Cube from ChanceCubes, it would be `chancecubes:chance_cube`.
-### rewards (List [HavokRewards]())
+### rewards (List [Havok Rewards](https://github.com/Musician101/DonationHavok/wiki/Havok-Rewards))
+A list of all of the reward tiers.

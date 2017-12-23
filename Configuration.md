@@ -92,7 +92,7 @@ Values:
 * [ID](https://github.com/Musician101/DonationHavok/wiki/Configuration#ID)
 * [Delay](https://github.com/Musician101/DonationHavok/wiki/Configuration#Delay)
 * [Double](https://github.com/Musician101/DonationHavok/wiki/Configuration#Double) [XYZ Offset](https://github.com/Musician101/DonationHavok/wiki/Configuration#XYZOffset)
-* XYZ Velocity, particles are able to be given movement while they're active. This is represented as a [Double](https://github.com/Musician101/DonationHavok/wiki/Configuration#Double)for each axis.
+* XYZ Velocity, particles are able to be given movement while they're active. This is represented as a [Double](https://github.com/Musician101/DonationHavok/wiki/Configuration#Double) for each axis.
 ### Sounds (List)
 This is where sounds go. Vanilla sounds work out of the box because the server already knows they exist, but custom sounds will only work if the server has a [resource pack](https://minecraft.gamepedia.com/Resource_pack) set. Players can opt out of the resource pack if they do not want to use it.
 Values:
@@ -227,4 +227,5 @@ The list of reward tier amounts that will be triggered right after this one. It'
       }
     }
   ]
-}```
+}
+```

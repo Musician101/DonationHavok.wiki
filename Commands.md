@@ -1,3 +1,4 @@
+All commands currently require you to be an OP and cannot be run from a Command Block or Console.
 ### /dh config
 Opens the config GUI.
 ### /dh reload

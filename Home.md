@@ -1,3 +1,5 @@
 Welcome to the DonationHavok wiki!
 
-Pages for this will go up soon!
+# [Commands](https://github.com/Musician101/DonationHavok/wiki/Commands)
+
+# [Configuration](https://github.com/Musician101/DonationHavok/wiki/Configuration)

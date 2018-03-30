@@ -1,7 +1,7 @@
 ### Bits Trigger Rewards (bits_trigger)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will allow cheers (a.k.a. bit donations) to trigger the rewards. Remember that 1 bit is the equivalent to $0.01.
 ### [Commands (commands)](https://github.com/Musician101/DonationHavok/wiki/Twitch-Chat-Command-Configuration)
-Edit the settings for the Twitch chat commands.
+Edit the settings for the [Twitch chat commands](https://github.com/Musician101/DonationHavok/wiki/Twitch-Chat-Commands).
 ### Enable (enable)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will enable Twitch integration.
 ### Factor Subscription Streaks Into the Final Total (factor_sub_streak)
@@ -10,6 +10,8 @@ A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Term
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will round the cost of the subscription cost to the nearest dollar.
 ### Subscriptions Trigger Rewards (subs_trigger)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will allow subscriptions to trigger the rewards.
+### Streamer Name (streamer_name)
+A [string](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#string) that represents the name of the streamer who's chat the mod join.
 ## Twitch Subscription Tiers
 |   Tier    | Months | Cost  |
 |:---------:|:------:|:-----:|

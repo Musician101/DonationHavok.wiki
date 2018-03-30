@@ -10,3 +10,14 @@ A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Term
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will round the cost of the subscription cost to the nearest dollar.
 ### Subscriptions Trigger Rewards (subs_trigger)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will allow subscriptions to trigger the rewards.
+## Twitch Subscription Tiers
+|   Tier    | Months | Cost  |
+|:---------:|:------:|:-----:|
+|  Tier 1   |   1    | $5.99 |
+|  Tier 2   |   3    | $9.99 |
+|  Tier 3   |   6    | $24.99|
+|  Prime*   |   1    | $5.99 |
+| Unknown** |   1    | $5.99 |
+
+*Technically Prime is free, but it represents monetary value is that of a Tier 1 sub.
+**You should never purposefully set this as it's only there if a situation arises where a subscription tier isn't recognized.

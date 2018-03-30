@@ -8,4 +8,4 @@ A list of [strings](https://github.com/Musician101/DonationHavok/wiki/Configurat
 ### Replace Unbreakable Blocks (replace_unbreakable_blocks)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, will replace blocks that Minecraft considers unbreakable (i.e. Bedrock).
 ### Rewards (rewards)
-A list of [rewards]().
+A list of [rewards](https://github.com/Musician101/DonationHavok/wiki/Reward).

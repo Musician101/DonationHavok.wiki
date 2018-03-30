@@ -1,6 +1,6 @@
 ### Bits Trigger Rewards (bits_trigger)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will allow cheers (a.k.a. bit donations) to trigger the rewards. Remember that 1 bit is the equivalent to $0.01.
-### [Commands (commands)]()
+### [Commands (commands)](https://github.com/Musician101/DonationHavok/wiki/Twitch-Chat-Command-Configuration)
 Edit the settings for the Twitch chat commands.
 ### Enable (enable)
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, that will enable Twitch integration.

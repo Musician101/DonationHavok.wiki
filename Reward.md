@@ -25,7 +25,7 @@ A list of [strings](https://github.com/Musician101/DonationHavok/wiki/Configurat
 A list of [sounds](https://github.com/Musician101/DonationHavok/wiki/Sound) that play.
 ## Reward Targeting
 Targeting other players only works on multiplayer. The order for targeting is as follows:
-* [Target Players](https://github.com/Musician101/DonationHavok/wiki/Reward/)
+* [Target Players](https://github.com/Musician101/DonationHavok/wiki/Reward/#target-players-target_players)
 * [Target All](https://github.com/Musician101/DonationHavok/wiki/Reward/#target-all-players-target_all_players)
 * [Targeting Via Notes](https://github.com/Musician101/DonationHavok/wiki/Reward/#allow-targeting-via-notes-allow_targeting_via_note)
 * [The Default Player set in General Settings](https://github.com/Musician101/DonationHavok/wiki/General-Configuration/#minecraft-name-mc_name)

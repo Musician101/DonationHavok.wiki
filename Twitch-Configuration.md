@@ -20,4 +20,5 @@ A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Term
 | Unknown** |   1    | $5.99 |
 
 *Technically Prime is free, but it represents monetary value is that of a Tier 1 sub.
+
 **You should never purposefully set this as it's only there if a situation arises where a subscription tier isn't recognized.

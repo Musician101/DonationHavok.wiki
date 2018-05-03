@@ -21,8 +21,12 @@ A list of [particles](https://github.com/Musician101/DonationHavok/wiki/Particle
 A [boolean](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#boolean), if set to true, will force the reward to target all players that are currently online.
 ### Target Players (target_players)
 A list of [strings](https://github.com/Musician101/DonationHavok/wiki/Configuration-Terminology#string) of player names that will be targeted specifically by this reward if they are online.
+### Schematics (schematics)
+A list of [schematics](https://github.com/Musician101/DonationHavok/wiki/Schematic) that will be pasted into the world.
 ### Sounds (sounds)
 A list of [sounds](https://github.com/Musician101/DonationHavok/wiki/Sound) that play.
+### [Structures (structures)](https://minecraft.gamepedia.com/Structure_block_file_format)
+A list of [structures](https://github.com/Musician101/DonationHavok/wiki/Structure)
 ## Reward Targeting
 Targeting other players only works on multiplayer. The order for targeting is as follows:
 * [Target Players](https://github.com/Musician101/DonationHavok/wiki/Reward/#target-players-target_players)
